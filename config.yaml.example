@@ -1,0 +1,8 @@
+arxiv:
+  categories: ["hep-ph", "gr-qc", "physics.hist-ph"]
+  max_per_category: 20
+rss_feeds:
+  - "https://phys.org/rss-feed/physics-news/"
+  - "https://www.quantamagazine.org/feed/"
+user_interests: "量子场论、广义相对论、量子力学的诠释问题、引力波"
+output_language: "zh-CN"
